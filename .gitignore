@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# OS
+.DS_Store
+
+# Data (DO NOT COMMIT RAW DATA)
+data/
+!data/.gitkeep
+
+# Outputs
+outputs/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
